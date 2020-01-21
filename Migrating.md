@@ -20,4 +20,10 @@ A few properties of hooks has changed:
 
 Secret values will not be populated when running `deploy-cli import` anymore. Instead, secrets are now populated with the value `_VALUE_NOT_SHOWN_`. If you plan to run tenant imports and exports using CI, the recommended action is to implement a task in your CI process to replace `_VALUE_NOT_SHOWN_` with the secrets your deployment requires before running the export task.
 
+# v2 to v3
+
+The `auth0-deploy-cli` was completely rewritten from version 1 to version 2 which means it is not backwards compatible. Please consider the following when upgrading:	
+
+- The directory structure and format has changed to allow for additional object types.	
+- The command line parameters have changed to allow for additional options such as export.
 
