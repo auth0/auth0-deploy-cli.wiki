@@ -2,7 +2,7 @@
 
 ### Scope changes
 
-This release requires that you grant additional scopes to the `deploy-cli-extension`. Refer to the [pre-requisites](#Pre-requisites) section below to add the new hooks-related scopes (`create:hooks`, `read:hooks`, `update:hooks`, `delete:hooks`).
+This release requires that you grant additional scopes to the `deploy-cli-extension`. Add the new hooks-related scopes (`create:hooks`, `read:hooks`, `update:hooks`, `delete:hooks`).
 
 # v4.dev to v4
 
