@@ -1,6 +1,6 @@
 # v5 to v6
 
-We accidentally include some beta changes in v5.4.0 and also v6.0.0 release. We have deprecated v6.0.0 on npmjs and have republished it as v6.0.1-beta.0. Please see this issue for more details: https://github.com/auth0/auth0-deploy-cli/issues/302
+We accidentally include some beta changes in v5.4.0 and also v6.0.0 release. We have deprecated v6.0.0 on npmjs and have republished it as v6.0.1-beta.0. Going forward, all beta releases of v6.x will be tagged with `beta` on npmjs. Please see this issue for more details: https://github.com/auth0/auth0-deploy-cli/issues/302
 
 ❗ note: if you have accidentally updated to v5.4.0 or v6.0.0 as production, please revert to the release tagged with `latest` on npm (currently 5.3.2)
 
