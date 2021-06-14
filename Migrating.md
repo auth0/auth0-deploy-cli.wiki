@@ -1,4 +1,23 @@
-# v5 to v6
+# v5 to v7
+
+Upgrading to Deploy CLI Tool v7 requires that the auth0-deploy-cli application be granted the following additional permissions (scopes) for the Auth0 Management API: 
+
+- `create:actions`
+- `read:actions`
+- `update:actions`
+- `delete:actions`
+- `read:organizations`
+- `update:organizations`
+- `create:organizations`
+- `delete:organizations`
+- `create:organization_connections`
+- `read:organization_connections`
+- `update:organization_connections`
+- `delete:organization_connections`
+
+To learn how to modify the required scopes, see [Create and Configure the Deploy CLI Application](https://auth0.com/docs/deploy/deploy-cli-tool/create-and-configure-the-deploy-cli-application).
+
+# v5 to v6 Beta
 
 We accidentally include some beta changes in v5.4.0 and also v6.0.0 release. We have deprecated v6.0.0 on npmjs and have republished it as v6.0.1-beta.0. Going forward, all beta releases of v6.x will be tagged with `beta` on npmjs. Please see this issue for more details: https://github.com/auth0/auth0-deploy-cli/issues/302
 
