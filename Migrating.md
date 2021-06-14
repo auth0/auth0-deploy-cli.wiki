@@ -2,7 +2,7 @@
 
 For version 7, the `auth0-deploy-cli` tool adds support for Organization and Action, and the support for Node.js version 8 is dropped.
 
-Upgrading to Deploy CLI Tool v7 requires that the auth0-deploy-cli application be granted the following additional permissions (scopes) for the Auth0 Management API: 
+Upgrading to Deploy CLI Tool v7 from v5 requires that the auth0-deploy-cli application be granted the following additional permissions (scopes) for the Auth0 Management API: 
 
 - `create:actions`
 - `read:actions`
